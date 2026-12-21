@@ -1,0 +1,11 @@
+name = "Resonance"
+version = "0.1.0"
+defaultTargets = ["Resonance"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "Resonance"
